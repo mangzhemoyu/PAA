@@ -1,2 +1,2 @@
 # PAA
-Progressive Axial Attention Block
+Progressive Axial Attention Module
